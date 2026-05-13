@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NYC Criminal Court System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top navigation bar -->
+  <header class="top-bar">
+    <div class="brand">
+      <div class="brand-text">
+        <span class="brand-name">CourtGraph</span>
+        <span class="brand-sep">/</span>
+        <span>NYC Criminal Court System</span>
+      </div>
+    </div>
+
+    <div class="stage-filters" id="stage-filters">
+      <!-- Stage pills injected by app.js -->
+    </div>
+
+    <div class="stage-nav">
+      <button class="nav-btn" id="prev-stage" title="Previous stage">&#8592;</button>
+      <button class="nav-btn" id="next-stage" title="Next stage">&#8594;</button>
+    </div>
+  </header>
+
+  <!-- Main content -->
+  <main class="layout">
+
+    <!-- Left detail panel -->
+    <aside class="detail-panel" id="detail-panel">
+      <!-- Populated by app.js -->
+    </aside>
+
+    <!-- Graph area -->
+    <section class="graph-section">
+      <svg id="graph" aria-label="NYC Criminal Court System network diagram"></svg>
+      <div class="legend" id="legend">
+        <!-- Populated by app.js -->
+      </div>
+    </section>
+
+  </main>
+
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
