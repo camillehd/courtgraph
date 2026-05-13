@@ -1,4 +1,4 @@
-# CourtGraph — NYC Criminal Court System
+# CourtGraph, Org Chart for NYC Criminal Court System
 
 An interactive network diagram visualizing how the NYC criminal legal system works, built for general audiences.
 
@@ -6,7 +6,7 @@ An interactive network diagram visualizing how the NYC criminal legal system wor
 
 ## What it shows
 
-- Every institution involved in a NYC criminal case — from arresting agencies through post-sentencing supervision
+- Every institution involved in a NYC criminal case, from arresting agencies through post-sentencing supervision
 - How cases flow between institutions at each stage
 - All five borough District Attorney offices and public defender organizations by name
 
