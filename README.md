@@ -2,7 +2,9 @@
 
 An interactive network diagram visualizing how the NYC criminal legal system works, built for general audiences.
 
-**Live view:** open `index.html` via a local server (see below).
+**🔗 Live site: [cam1lled.github.io/courtgraph](https://cam1lled.github.io/courtgraph/)**
+
+No install needed — just open the link. You can also [run it locally](#running-locally) if you'd like.
 
 ## What it shows
 
@@ -26,11 +28,15 @@ An interactive network diagram visualizing how the NYC criminal legal system wor
 
 ## Running locally
 
+Clone the repo and serve the folder with any static file server — for example Python's built-in one:
+
 ```bash
+git clone https://github.com/cam1lled/courtgraph.git
+cd courtgraph
 python3 -m http.server 3400
 ```
 
-Then open [http://localhost:3400](http://localhost:3400) in your browser.
+Then open [http://localhost:3400](http://localhost:3400) in your browser. (Opening `index.html` directly via `file://` also works, but a local server is recommended so the scripts load reliably.)
 
 ## File structure
 
