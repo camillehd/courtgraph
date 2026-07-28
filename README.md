@@ -1,10 +1,10 @@
 # CourtGraph, Org Chart for NYC Criminal Court System
 
-An interactive network diagram visualizing how the NYC criminal legal system works, built for general audiences.
+An interactive org chart visualizing how the NYC criminal legal system works, built for general audiences.
 
 **🔗 Live site: [cam1lled.github.io/courtgraph](https://cam1lled.github.io/courtgraph/)**
 
-No install needed — just open the link. You can also [run it locally](#running-locally) if you'd like.
+No install needed; you can also [run it locally](#running-locally) 
 
 ## What it shows
 
